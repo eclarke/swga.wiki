@@ -10,19 +10,24 @@ You can install SWGA without needed admin privileges on your machine, which is u
 
 ## Normal installation (without admin)
 
-1. Download SWGA
+1. **Download**
+    
     Open a terminal window and type the following:
+
     ```sh
     curl -LOk https://codeload.github.com/eclarke/swga/zip/master
     unzip master.zip
     cd swga-master
     ```
-2. Compile and install
-    In the `swga-master` folder, type the following, and see [[Troubleshooting|Troubleshooting]] if you have problems:
+2. **Install**
+
+    You can either compile the required C/C++ code from source, or use our handy pre-built binaries. If you want to use the pre-built binaries, simply change `make` to `make prebuilt` in the instructions below. If you have problems with these binaries, try building from source (i.e. just `make`). See [[Troubleshooting]] if you run into problems.
+    In the `swga-master` folder, type the following:
 
     On Linux: `make user=1`
 
     On Mac OS X: `make user=1 osx=1 CC=g++-4.8` 
 
 3. Test that everything works
-    Still in the `swag-master` folder, type `python test_swga.py` and make sure no errors are produced. 
+
+    Still in the `swga-master` folder, type `python test_swga.py` and make sure no errors are produced. 
