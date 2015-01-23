@@ -28,6 +28,6 @@ You can install SWGA without needed admin privileges on your machine, which is u
 
     On Mac OS X: `make user=1 osx=1 CC=g++-4.8` 
 
-3. Test that everything works
+3. **Test**
 
     Still in the `swga-master` folder, type `python test_swga.py` and make sure no errors are produced. 
