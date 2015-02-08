@@ -8,7 +8,7 @@
 # Recommended installation (self-contained, no admin required)
 This method will install SWGA into a Python virtual environment (virtualenv) on your machine. This is the best choice if you are using a computer in which you do not have administrative rights (e.g. a server or cluster). You will still need **GCC 4.6** or higher installed. 
 
-1. Choose a folder to work in. I recommend just creating a new folder; for these instructions I'll pretend it's called `swga_workspace` but you can use whatever folder you want. From a terminal window:
+0. Choose a folder to work in. I recommend just creating a new folder; for these instructions I'll pretend it's called `swga_workspace` but you can use whatever folder you want. From a terminal window:
 ```sh
 $ mkdir ~/swga_workspace
 ```
@@ -40,3 +40,10 @@ $ mkdir ~/swga_workspace
     ```sh
     $ py.test 
     ```
+
+5. Return to the SWGA working directory `~/swga_workspace` and run SWGA init:
+    ```
+    cd ~/swga_workspace
+    swga init
+    ```
+    And just follow the prompts!
