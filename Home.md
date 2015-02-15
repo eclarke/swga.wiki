@@ -1,20 +1,25 @@
 # Quick Start
 
-First, follow the installation instructions (which bring you to step 1 here).
+First, follow the [[installation|Installation]] instructions (which bring you to step 1 here).
 
-Choose a folder to work in (we'll call it SWGA_FOLDER as a placeholder here) and type the following commands in your terminal:
 
-1. **Init**: Tell SWGA where your foreground and background genomes are. They don't need to be in SWGA_FOLDER.
-  ```
+1. **Init**: Choose a folder to work in, which I'll reference as SWGA_FOLDER going forward (but you can, and should, name it something appropriate for your project!).
+  ```sh
+  $ mkdir SWGA_FOLDER
+  $ cd SWGA_FOLDER
   $ swga init
   ```
+  The `init` command asks you for the location of your foreground and background genomes. You can drag and drop the FASTA files to the prompts if you're working on a desktop, or type the full path if you're working on a server. If the file doesn't exist at the path, or if it's not a valid FASTA file, `init` will exit.
 
-  This makes a file called 'parameters.cfg' in your SWGA_FOLDER. Take the time to read through it. Each option is broken down by command. You can also specify each of these options when you actually call the command by using 
+  `init` makes a file called 'parameters.cfg' in your SWGA_FOLDER. Take the time to read through it. Each option is broken down by command. You can also specify each of these options when you actually call the command by using 
   ```
   $ swga <command> [--option_name]
   ```
-  Finally, you can also change the option in the parameters.cfg file by either editing the file, or calling `swga setopts <command> <option> <new_value>`.
-2. **Count**: Count the kmers in the foreground and background genomes. The default kmer size range is 5-12bp. You can change this using the --min_size or --max_size parameters. This step will take a while depending on how big your background genome is, but be patient- if you re-run this it will remember the sizes you've already counted.
+  Finally, you can also change the option in the parameters.cfg file by either editing the file, or calling `swga setopts <command> <option> <new_value>`. The defaults used here are just reasonable guesses that **should be changed** to fit your particular set of genomes. 
+
+  *Note:* parameters like the path to your foreground and background genome and those genomes' lengths are filled in for you by `init` and don't need to be altered unless you really want to.
+
+2. **Count**: Count the kmers in the foreground and background genomes. The default kmer size range is 5-12bp. You can change this using the --min_size or --max_size parameters. This step will take a while depending on how big your background genome is, but be patient- if you re-run this it will remember the sizes you've already counted. In addition, it only keeps kmers that bind at least a few times to the foreground genome and not too many times to the background genome. This prevents us from spending time storing kmers that we'll never use. You can change these cutoffs in the 'parameters.cfg' file or as command options.
   ```
   $ swga count
   ```
@@ -23,9 +28,9 @@ Choose a folder to work in (we'll call it SWGA_FOLDER as a placeholder here) and
   ```
   $ swga summary
   ```
-  You can type this command at any time to get some statistics about your workflow so far.
+  *Note:* You can type this command at any time to get some statistics about your workflow so far. Once you've selected primers to use and started finding sets, `summary` will give you information about the best set found so far.
 
-4. **Filter**: Choose primers based on various criteria, which can be found by looking in the [filter] section of the parameters.cfg file in your SWGA_FOLDER, or by typing `--help` after the command.
+4. **Filter**: Choose primers based on various criteria, such as minimum foreground binding frequency, maximum background binding frequency, and min and max melt temp. All these criteria can be found by looking in the [filter] section of the parameters.cfg file in your SWGA_FOLDER, or by typing `--help` after the `filter` command. As with all commands, if you don't specify anything, it will use the options in 'parameters.cfg'.
   ```
   $ swga filter
   ```
@@ -35,7 +40,11 @@ Choose a folder to work in (we'll call it SWGA_FOLDER as a placeholder here) and
   ```
   $ swga find_sets
   ```
-  The `find_sets` command filters possible sets based on their average total binding to the background genome, the maximum distance between primer binding sites in the foreground genome, and a variety of other metrics, including the evenness of binding site distributions. You can specify all these criteria, including a "score" function, as options in your parameters.cfg or as command-line options. By default, the process will stop after it finds 500 valid sets or runs out of sets to find; this may or may not occur quickly based on how restrictive your filters are.
+  The `find_sets` command filters possible sets based on their average total binding to the background genome and the maximum distance between primer binding sites in the foreground genome. It then scores sets that pass those thresholds using a variety of metrics. If no sets appear to be passing these thresholds, try setting the `--max_fg_bind_dist` to something just slightly higher than the 'Smallest max binding distance' value found so far.
+
+  Once a set passes these thresholds it is scored using a variety of criteria, including the evenness and distance between binding sites in the foreground genome. You can see the default scoring function in the parameters that are printed when you call the command. By default, lower scores are better.
+  
+  You can specify all these thresholds, including the "score" function, as options in your parameters.cfg or as command-line options. By default, the process will stop after it finds 500 valid sets or runs out of sets to find; this may or may not occur quickly based on how restrictive your filters are.
 
   If you leave `find_sets` running in a separate terminal window, you can open a new window, move to your SWGA_FOLDER, then run `swga summary` to get the best set found so far. The window in which `find_sets` is running will give you a count of how many sets passed your filters, and what the average foreground binding distance is so far. Once you've accumulated some sets, and you want to work with them, move on to the next step.
 
