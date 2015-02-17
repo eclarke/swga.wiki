@@ -1,9 +1,9 @@
 # Quick Start
 
-First, follow the [[installation|Installation]] instructions (which bring you to step 1 here).
+First, follow the [[installation|Installation]] instructions (which bring you to step 1 here). If you followed the instructions outlined, you should be working in a virtual environment you set up. To return to the virtual environment, remember you can type `cd ~/swga_workspace; source bin/activate` (where 'swga_workspace' is whatever you named it).
 
 
-1. **Init**: Choose a folder to work in, which I'll reference as SWGA_FOLDER going forward (but you can, and should, name it something appropriate for your project!).
+1. **Init**: Create a project folder inside the workspace you set up before. I'll reference this project folder as as SWGA_FOLDER going forward (but you can, and should, name it something appropriate for your project!). 
   ```sh
   $ mkdir SWGA_FOLDER
   $ cd SWGA_FOLDER
