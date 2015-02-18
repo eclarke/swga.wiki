@@ -2,9 +2,14 @@
 
 Some of the default parameters will need to be altered to find the best primer sets to selectively amplify a species, depending on the target and the background species. Below are descriptions of parameters that are likely to  impact primer selection and those that are less likely to impact primer selection. Parameters are placed in High Impact or Low Impact categories based on our current experience and are likely to change as this protocol is applied to more systems.  
 
-HIGH IMPACT PARAMETERS
-1. 
+## HIGH IMPACT PARAMETERS
+**max_bg_bind**: maximum number of sites in the background (bg) dataset that a primer binds. If a k-mer binds in MORE locations in the background than is specified by this parameter, that sequence is excluded as a potential primer.
+**min_fg_bind**: minimum number of sites in the target (foreground - fg) dataset that a primer binds. If a k-mer binds in FEWER locations in the target than is specified by this parameter, that sequence is excluded as a potential primer.
 
+
+ 
+
+## LOW IMPACT PARAMETERS
 **k-mer size**: This is the number of bases in the primers to be searched. The defaults `min_size = 5;
 max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
 
