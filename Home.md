@@ -11,7 +11,7 @@ First, follow the [[installation|Installation]] instructions (which bring you to
   ```
   The `init` command asks you for the location of your foreground and background genomes. You can drag and drop the FASTA files to the prompts if you're working on a desktop, or type the full path if you're working on a server. If the file doesn't exist at the path, or if it's not a valid FASTA file, `init` will exit.
 
-  `init` makes a file called 'parameters.cfg' in your SWGA_FOLDER. Take the time to read through it. Each option is broken down by command. You can also specify each of these options when you actually call the command by using 
+  `init` makes a file called 'parameters.cfg' in your SWGA_FOLDER. Take the time to read through it and visit the [Parameters Overview](https://github.com/eclarke/swga/wiki/ParametersOverview) Page for an explanation of the purpose of each parameter. Each option is broken down by command. You can also specify each of these options when you actually call the command by using 
   ```
   $ swga <command> [--option_name]
   ```
