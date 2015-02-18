@@ -1,1 +1,1 @@
-The manual will go here
+Working on a more detailed manual
