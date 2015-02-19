@@ -72,3 +72,7 @@ This parameter value will be used during future command calls. The default param
   # Get top 10 sets ordered by most even foreground binding site distribution:
   $ swga export sets --order_by fg_gini_index --limit 10
   ```
+
+###Output example
+
+![](/Users/dbrisson/Documents/SWGA/output.pdf)
