@@ -6,7 +6,7 @@ Some of the default parameters will need to be altered to find the best primer s
 ### Selective primers 
 Parameters associated with finding selective primers are utilized by the `count` command and the `filter` command.
 
-  **min_size; max_size**: the minimum and maximum size of the k-mers to be searched
+  **min_size; max_size**: This is the number of bases in the primers to be searched. The defaults `min_size = 5; max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
 
   **max_bg_bind**: maximum number of sites in the background (bg) dataset that a primer binds. If a k-mer binds in MORE locations in the background than is specified by this parameter, that sequence is excluded as a potential primer.
 
@@ -34,8 +34,4 @@ Parameters associated with assembling primer sets are utilized by the `find_sets
  
 
 ## LOW IMPACT PARAMETERS
-**k-mer size**: This is the number of bases in the primers to be searched. The defaults `min_size = 5;
-max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
 
-
- minimum and maximum number of 
