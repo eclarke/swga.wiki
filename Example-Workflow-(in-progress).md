@@ -1,5 +1,5 @@
 # Introduction
-In this workflow we'll be selecting primer sets that amplify the primary chromosome of [_Borrellia burgdorferi_](http://www.ncbi.nlm.nih.gov/nuccore/15594346) against the [_Escherichia coli_](http://www.ncbi.nlm.nih.gov/nuccore/NC_000913) genome using SWGA. 
+In this workflow we'll be selecting primer sets that amplify the primary chromosome of [_Borrelia burgdorferi_](http://www.ncbi.nlm.nih.gov/nuccore/15594346) against the [_Escherichia coli_](http://www.ncbi.nlm.nih.gov/nuccore/NC_000913) genome using SWGA. 
 
 ## Step 1: Initialize your virtualenv (set up in the [[Installation]] instructions) and create a new project folder:
 ```sh
@@ -13,7 +13,7 @@ $ cd Bb_v_Ec
 ```sh
 # Download the B. burgdorferi chromosome (GI:15594346)
 $ curl "http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?\
-db=nuccore&id=15594346&rettype=fasta&retmode=text" -o borrellia.fasta
+db=nuccore&id=15594346&rettype=fasta&retmode=text" -o borrelia.fasta
 # Download the E. coli genome (GI:556503834)
 $ curl "http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?\
 db=nuccore&id=556503834&rettype=fasta&retmode=text" -o ecoli.fasta
