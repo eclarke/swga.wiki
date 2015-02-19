@@ -15,7 +15,14 @@ First, follow the [[installation|Installation]] instructions (which bring you to
   ```
   $ swga <command> [--option_name]
   ```
-  Finally, you can also change the option in the parameters.cfg file by either editing the file, or calling `swga setopts <command> <option> <new_value>`. The defaults used here are just reasonable guesses that **should be changed** to fit your particular set of genomes. 
+  For example, `swga count --max_size 12` will set the max_size parameter to 12bp while running the `count` command. This does NOT permanently change the max_size parameter during future calls of the `count` command or any other command.
+
+  Finally, you can also change the option in the parameters.cfg file by either editing the file, or calling 
+  ```
+  $swga setopt <command> <option> <new_value>
+  ```
+  For example, `swga setopt count max_size 12` will set the max_size parameter to 12bp in the parameter.cfg file.
+This parameter value will be used during future command calls. The default parameter values are currently reasonable guesses that **should be changed** to fit your particular set of genomes. 
 
   *Note:* parameters like the path to your foreground and background genome and those genomes' lengths are filled in for you by `init` and don't need to be altered unless you really want to.
 
