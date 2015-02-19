@@ -57,11 +57,11 @@ This parameter value will be used during future command calls. The default param
 
 6. **Export**: You can export info about primers and sets using the `export` command. For instance, to get the top 50 highest ranked sets:
   ```
-  $ swga export sets --order_by score --descending --limit 50
+  $ swga export sets --order_by score --limit 50
   ```
   By default, `export` prints the data to your screen. To save this to a file:
   ```
-  $ swga export sets --order_by score --descending --limit 50 > best_sets.txt
+  $ swga export sets --order_by score --limit 50 > best_sets.txt
   ```
   If you wanted to get a set by ID (for instance, the best set as shown by `swga summary`), use `--id` instead. More examples:
   ```sh
@@ -99,6 +99,6 @@ Each row of the table corresponds to a primer set.
 
 **fg_dist_gini**: the Gini coefficient of the distances between primer binding sites in the target dataset. The Gini coefficient measures the evenness in a dataset where **0** is perfectly even (all values are the same) and **1** is as uneven as possible. Maximizing evenness of primer coverage should maximize evenness of amplification.
 
-**scoring_fn**: the current scoring function `(fg_dist_mean * fg_dist_gini)) / (bg_ratio)` 
+**scoring_fn**: the primers that result in the minimum score from the current scoring function `(fg_dist_mean * fg_dist_gini)) / (bg_ratio)` are most optimal given our current thinking. These primer sets minimize the distance between primer binding sites in the target genome (*fg_dist_mean*), minimize the Gini coefficient (*fg_dist_gini*: Gini coefficient values near 0 are the most evenly distributed throughout the target genome), and maximize the distance between primer binding sites in the background dataset (*bg_ratio*)
 
-*primers*: The sequence of the primers in the primer set.
+**primers**: The sequence of the primers in the primer set.
