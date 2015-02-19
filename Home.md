@@ -83,12 +83,21 @@ The output for the `export` command will have the form:
 |0.1521|3|51573.9|23242|3977.0|4028.3|0.5071|(fg_dist_mean * (1 / fg_dist_gini)) / (bg_ratio)|AAAAATTAAT,TCTTTTGAA,TTTCAAAAAA|
 
 Each row of the table corresponds to a primer set.
+
 *score*: the result of the scoring function (*scoring_fn*). There is currently only one scoring function. 
+
 *set_size*: the number of primers in the set.
+
 *bg_ratio*: the mean distance between primer binding sites in the background dataset.
-*fg_max_dist*:
-*fg_dist_mean*:
-*fg_dist_std*:
-*fg_dist_gini*: The 
-*scoring_fn*:
+
+*fg_max_dist*: the maximum distance between any two primer binding sites in the target dataset.
+
+*fg_dist_mean*: the mean distance between primer binding sites in the target dataset.
+
+*fg_dist_std*: the standard deviation of the distances between primer binding sites in the target dataset.
+
+*fg_dist_gini*: the Gini coefficient of the distances between primer binding sites in the target dataset. The Gini coefficient measures the evenness in a dataset where *0* is perfectly even (all values are the same) and *1* is as uneven as possible. Maximizing evenness of primer coverage should maximize evenness of amplification.
+
+*scoring_fn*: ????
+
 *primers*: The sequence of the primers in the primer set.
