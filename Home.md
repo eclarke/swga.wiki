@@ -31,6 +31,8 @@ This parameter value will be used during future command calls. The default param
   $ swga count
   ```
 
+  *Note:* you can break out of this or any process using `Ctrl-C`.
+
   At this point, you can get a sense the primers you've collected:
   ```
   $ swga summary
