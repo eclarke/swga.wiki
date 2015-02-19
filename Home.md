@@ -85,7 +85,7 @@ This parameter value will be used during future command calls. The default param
 
 
 |score|set_size|bg_ratio|fg_max_dist|fg_dist_mean|fg_dist_std|fg_dist_gini|scoring_fn|primers|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|----|-----|-----|------|-------|-----|-----|------------|-----|
 |0.1612|2|76092.7|28119|5913.8|5517.3|0.4822|(fg_dist_mean * (1 / fg_dist_gini)) / (bg_ratio)|TCTTTTGAA,TTTCAAAAAA|
 |0.1537|3|49379.3|27778|3826.6|3987.5|0.5042|(fg_dist_mean * (1 / fg_dist_gini)) / (bg_ratio)|ATTTTGAAAA,TCTTTTGAA,TTTCAAAAAA|
 |0.1521|3|51573.9|23242|3977.0|4028.3|0.5071|(fg_dist_mean * (1 / fg_dist_gini)) / (bg_ratio)|AAAAATTAAT,TCTTTTGAA,TTTCAAAAAA|
