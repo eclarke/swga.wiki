@@ -1,1 +1,0 @@
-Working on a more detailed manual
