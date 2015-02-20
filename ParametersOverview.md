@@ -19,11 +19,15 @@ Parameters associated with finding selective primers are utilized by the `count`
 ### Primer Sets
 Parameters associated with assembling primer sets are utilized by the `find_sets` command.
 
-**min_size**: minimum number of primers in a set. Steph has some comments about this
+**min_size**: minimum number of primers in a set. While increasing this value will remove smaller primer sets from the final output, it will not have a significant effect on search time as the algorithm still searches smaller sets to identify larger candidate sets.
+Steph has some comments about this
 
-**max_size**: maximum number of primers in a set. Steph has some comments about this
+**max_size**: maximum number of primers in a set. Theoretically, selective sets may be of any size. However, it is unclear if increasing the maximum set size after a point yields better sets. The size of the best set may also depend on the specific foreground and background genomes that are used.
+It is important to note that changing the maximum set size will change the size of the search space and may change the order in which the algorithm searches the space.
+Steph has some comments about this
 
-**max_hetdimer_bind**: maximum number of consecutive complimentary bases between two primers in a primer set. Sesh, can you comment why this is important
+**max_hetdimer_bind**: maximum number of consecutive complimentary bases between two primers in a primer set. 
+Sesh, can you comment why this is important
 
 **min_bg_bind_dist**: minimum allowable AVERAGE distance between primers in the background dataset. Larger distances between priming sites result in lower levels of amplification by the phi29 enzyme. However, this enzyme has high processivity (~70kb), so the primers may need to be quite far apart. Note that this is an AVERAGE distance, thus some areas of the background may be amplified despite a large values for this parameter.
 
@@ -34,4 +38,3 @@ Parameters associated with assembling primer sets are utilized by the `find_sets
  
 
 ## LOW IMPACT PARAMETERS
-
