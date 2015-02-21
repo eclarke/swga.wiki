@@ -12,9 +12,9 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count, filter, find_sets, export   |fg_genome_fp|Path to foreground genome|Organizational|
 |count, filter   |bg_genome_fp|Path to background genome|Organizational|
 |count   |[min_size](./ParametersOverview#selective-primers) |Minimum primer size|High Impact|
-|count |max_size|Maximum primer size|High Impact|
-|count |min_fg_bind|Minimum binding sites for a primer in the foreground genome|High Impact|
-|count |min_bg_bind|Maximum binding sites for a primer in the background genome|High Impact|
+|count |[max_size](./ParametersOverview#selective-primers)|Maximum primer size|High Impact|
+|count |[min_fg_bind](./ParametersOverview#selective-primers)|Minimum binding sites for a primer in the foreground genome|High Impact|
+|count |[min_bg_bind](#selective-primers)|Maximum binding sites for a primer in the background genome]|High Impact|
 |count|exclude_fp|Path to fasta of primer sequences to exclude||
 |count|exclude_threshold|# of binding sites threshold to use for excluding exclude_fp primers||
 |summary, filter|bg_length|Length of background genome (autofilled by program)|Organizational|
