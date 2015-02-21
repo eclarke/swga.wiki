@@ -27,13 +27,13 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |filter|[max_tm](#selective-primers)|Maximum primer melting temperature||
 |find_sets|[min_size](#primer-sets)|Minimum set size||
 |find_sets|[max_size](#primer-sets)|Maximum set size||
-| find_sets |[max_hetdimer_bind](#primer-sets)|Maximum consecutive base binding allowed||
-| find_sets |min_bg_bind_dist|||
-| find_sets |max_fg_bind_dist|||
-| find_sets |max_sets|||
-| find_sets |score_expression|||
+| find_sets |[max_hetdimer_bind](#primer-sets)|Maximum consecutive base binding allowed for homo- or hetero-dimer formation||
+| find_sets |[min_bg_bind_dist](#primer-sets)|Minimum average distance between primers in a set in the background genome||
+| find_sets |[max_fg_bind_dist](#primer-sets)|Maximum distance between any two primer binding sites in a set in the foreground genome||
+| find_sets |[max_sets](#primer-sets)|Maximum number of primer sets to produce||
+| find_sets |[score_expression](#primer-sets)|Expression used to calculate the score for a primer set||
 | find_sets |plugin_score_fun|||
-|export|window_size|||
+|export|window_size|Size of sliding window used to calculate the number of primer binding sites in the bedgraph||
 
 
 ## HIGH IMPACT PARAMETERS
