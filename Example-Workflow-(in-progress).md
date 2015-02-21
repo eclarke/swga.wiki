@@ -23,14 +23,14 @@ db=nuccore&id=556503834&rettype=fasta&retmode=text" -o ecoli.fasta
 ```sh
 $ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 ```
-The output from this command should give you an overview of your two genomes
+The output from this command should give you an overview of your two genomes as shown below
 
 ```sh
 $ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 
 ## SWGA Initialization ---------------------------
 
-This will set up a workspace for SWGA in the current directory (/Users/sesh/swga_workspace/swga-master/Bb_v_Ec).
+This will set up a workspace for SWGA in the current directory (/Users/default/swga_workspace/swga-master/Bb_v_Ec).
 
 As part of this process, a default parameters file will be created that contains
 some reasonable options for each part of the pipeline. This will be
