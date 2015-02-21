@@ -1,3 +1,6 @@
+## A note on updating
+Updates and bug fixes are released all the time. To update, follow steps 3-5 in the [[Installation]] instructions.
+
 # Quick Start
 
 First, follow the [[installation|Installation]] instructions (which bring you to step 1 here). If you followed the instructions outlined, you should be working in a virtual environment you set up. To return to the virtual environment, remember you can type `cd ~/swga_workspace; source bin/activate` (where 'swga_workspace' is whatever you named it).
