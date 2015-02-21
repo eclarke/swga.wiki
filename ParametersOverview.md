@@ -8,9 +8,9 @@ Below is a table of all parameters, a short definition, and their category. Comp
 
 |Command | Parameter     | Definition| Category |
 |--------|---------------|-----------|----------|
-|count   |primer_db|Primer database name|Organizational|
-|count   |fg_genome_fp|Path to foreground genome|Organizational|
-|count   |bg_genome_fp|Path to background genome|Organizational|
+|count/summary/filter/find_sets/export   |primer_db|Primer database name|Organizational|
+|count/filter/find_sets/export   |fg_genome_fp|Path to foreground genome|Organizational|
+|count/filter   |bg_genome_fp|Path to background genome|Organizational|
 |count   |min_size|Minimum primer size|High Impact|
 |count |max_size|Maximum primer size|High Impact|
 |count |min_fg_bind|Minimum binding sites for a primer in the foreground genome|High Impact|
