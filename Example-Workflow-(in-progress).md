@@ -21,6 +21,6 @@ db=nuccore&id=556503834&rettype=fasta&retmode=text" -o ecoli.fasta
 
 ## Step 3: Initialize the directory for SWGA
 ```sh
-$ swga init --foreground borrelia.fasta --background ecoli.fasta
+$ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 ```
 The output from this command should give you an overview of your two genomes
