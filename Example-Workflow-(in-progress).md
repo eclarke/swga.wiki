@@ -30,7 +30,7 @@ $ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 
 ## SWGA Initialization ---------------------------
 
-This will set up a workspace for SWGA in the current directory (/Users/default/swga_workspace/swga-master/Bb_v_Ec).
+This will set up a workspace for SWGA in the current directory (/Users/def/swga_workspace/swga-master/Bb_v_Ec).
 
 As part of this process, a default parameters file will be created that contains
 some reasonable options for each part of the pipeline. This will be
@@ -44,12 +44,12 @@ corresponding values are not specified on the command line, or if the
 "swga autopilot" command is used.
 
 
-Foreground genome: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
+Foreground genome: /Users/def/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
   Length:  910724 bp
   Records: 1
 
 
-Background genome: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta
+Background genome: /Users/def/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta
   Length:  4641652 bp
   Records: 1
 
