@@ -19,15 +19,21 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count|exclude_threshold|# of binding sites threshold to use for excluding exclude_fp primers||
 |summary, filter|bg_length|Length of background genome (autofilled by program)|Organizational|
 |summary, filter|fg_length|Length of foreground genome (autofilled by program)|Organizational|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|filter|skip_filtering|Skip the filtering step||
+|filter|max_primers|Maximum number of primers to keep after filtering||
+|filter|fg_min_avg_rate |||
+|filter| bg_max_avg_rate |||
+|filter|min_tm|||
+|filter|max_tm|||
+|find_sets|min_size|||
+|find_sets|max_size|||
+| find_sets |max_hetdimer_bind|||
+| find_sets |min_bg_bind_dist|||
+| find_sets |max_fg_bind_dist|||
+| find_sets |max_sets|||
+| find_sets |score_expression|||
+| find_sets |plugin_score_fun|||
+|export|window_size|||
 
 
 ## HIGH IMPACT PARAMETERS
