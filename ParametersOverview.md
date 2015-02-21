@@ -8,7 +8,7 @@ Below is a table of all parameters, a short definition, and their category. Comp
 
 | Parameter | Definition| Category |
 |-----------|-----------|----------|
-|COMMAND: count|||
+|COMMAND: count|
 |primer_db|Primer database name|Organizational|
 |fg_genome_fp|Path to foreground genome|Organizational|
 |bg_genome_fp|Path to background genome|Organizational|
