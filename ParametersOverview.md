@@ -6,10 +6,9 @@ Some of the default parameters will need to be altered to find the best primer s
 
 Below is a table of all parameters, a short definition, and their category. Complete descriptions of the parameters can be found after the table.
 
-| Parameter     | Definition| Category |
-|---------------|-----------|----------|
-|COMMAND: count |                     ||
-|primer_db|Primer database name|Organizational|
+|Command | Parameter     | Definition| Category |
+|--------|---------------|-----------|----------|
+|count   |primer_db|Primer database name|Organizational|
 |fg_genome_fp|Path to foreground genome|Organizational|
 |bg_genome_fp|Path to background genome|Organizational|
 |min_size|Minimum length size|High Impact|
