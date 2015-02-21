@@ -5,6 +5,7 @@ Some of the default parameters will need to be altered to find the best primer s
 ## PARAMETERS TABLE
 
 Below is a table of all parameters, a short definition, and their category. Complete descriptions of the parameters can be found after the table.
+
 | Parameter | Definition| Category |
 |-----------|-----------|----------|
 |COMMAND: count|||
