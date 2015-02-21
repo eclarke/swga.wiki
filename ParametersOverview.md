@@ -15,8 +15,8 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count |max_size|Maximum primer size|High Impact|
 |count |min_fg_bind|Minimum binding sites for a primer in the foreground genome|High Impact|
 |count |min_bg_bind|Maximum binding sites for a primer in the background genome|High Impact|
-|||||
-|||||
+|count|exclude_fp|Path to fasta of primer sequences to exclude||
+|count|exclude_threshold|# of binding sites threshold to use for excluding exclude_fp primers||
 |||||
 |||||
 |||||
