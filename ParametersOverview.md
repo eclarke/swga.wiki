@@ -11,16 +11,17 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count   |primer_db|Primer database name|Organizational|
 |count   |fg_genome_fp|Path to foreground genome|Organizational|
 |count   |bg_genome_fp|Path to background genome|Organizational|
-|count   |min_size|Minimum length size|High Impact|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|count   |min_size|Minimum primer size|High Impact|
+|count |max_size|Maximum primer size|High Impact|
+|count |min_fg_bind|Minimum binding sites for a primer in the foreground genome|High Impact|
+|count |min_bg_bind|Maximum binding sites for a primer in the background genome|High Impact|
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 
 
 ## HIGH IMPACT PARAMETERS
