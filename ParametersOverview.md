@@ -9,9 +9,9 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |Command | Parameter     | Definition| Category |
 |--------|---------------|-----------|----------|
 |count   |primer_db|Primer database name|Organizational|
-|fg_genome_fp|Path to foreground genome|Organizational|
-|bg_genome_fp|Path to background genome|Organizational|
-|min_size|Minimum length size|High Impact|
+|count   |fg_genome_fp|Path to foreground genome|Organizational|
+|count   |bg_genome_fp|Path to background genome|Organizational|
+|count   |min_size|Minimum length size|High Impact|
 ||||
 ||||
 ||||
