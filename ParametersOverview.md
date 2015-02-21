@@ -21,13 +21,13 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |summary, filter|fg_length|Length of foreground genome (autofilled by program)|Organizational|
 |filter|skip_filtering|Skip the filtering step||
 |filter|max_primers|Maximum number of primers to keep after filtering||
-|filter|fg_min_avg_rate |||
-|filter| bg_max_avg_rate |||
-|filter|min_tm|||
-|filter|max_tm|||
-|find_sets|min_size|||
-|find_sets|max_size|||
-| find_sets |max_hetdimer_bind|||
+|filter|fg_min_avg_rate |**should not be user accessible?**||
+|filter| bg_max_avg_rate |**should not be user accessible?**||
+|filter|[min_tm](#selective-primers)|Minimum primer melting temperature||
+|filter|[max_tm](#selective-primers)|Maximum primer melting temperature||
+|find_sets|[min_size](#primer-sets)|Minimum set size||
+|find_sets|[max_size](#primer-sets)|Maximum set size||
+| find_sets |[max_hetdimer_bind](#primer-sets)|Maximum consecutive base binding allowed||
 | find_sets |min_bg_bind_dist|||
 | find_sets |max_fg_bind_dist|||
 | find_sets |max_sets|||
