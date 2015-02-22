@@ -59,7 +59,6 @@ Done!
 ```
 
 ## Step 4: Count the frequency of primers (kmers) in the foreground and background genomes
-
 ```sh
 $ swga count
 ```
@@ -75,4 +74,39 @@ Available disk space in /Users/def/swga_workspace/swga-master/Bb_v_Ec/.swga_tmp:
 Sequentially counting ~35 MB of kmers with 4 partition(s) and 9 passes using 1 thread(s), ~4096 MB of memory and ~4 MB of disk space
 | Counting kmers                                                                                     |
 99.1   %     elapsed:      1 min 10    sec      estimated remaining:      0 min 1     sec 
+```
+
+## Step 4: Filter individual primers
+```sh
+$ swga filter
+```
+
+The program will filter the primers based on melting temp and frequency of binding to foreground and background genome. Primers are then sorted by *frequency of foreground binding / frequency of background binding* and the top N primers are chosen.
+The program will output the the parameters used and progress.
+
+```sh
+$ swga filter
+Command: filter
+- fg_genome_fp: /Users/def/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
+- bg_length: 4641652
+- min_tm: 15.0
+- max_primers: 200
+- bg_genome_fp: /Users/def/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta
+- max_tm: 45.0
+- fg_min_avg_rate: 0.000109802750339
+- bg_max_avg_rate: 0.00215440537119
+- input: None
+- skip_filtering: None
+- fg_length: 910724
+- primer_db: primers.db
+5840 primers bind foreground genome with avg rate >= 0.000109802750339 sites/bp
+5840 primers bind background genome with avg rate <= 0.00215440537119 sites/bp
+Finding melting temps...[================================] 5840/5840 - 00:00:00
+Updating database...[================================] 59/58 - 00:00:00
+5055 of those primers have a melting temp within given range
+Finding binding sites for 200 primers: 
+[====================] 100%
+
+Updating database... [================================] 2/2 - 00:00:00
+Marked 200 primers as active.
 ```
