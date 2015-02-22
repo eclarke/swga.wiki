@@ -64,7 +64,7 @@ $ swga count
 ```
 
 The program will count the frequency of primers from the `min_size` to `max_size` as defined in the parameters.cfg file.
-A progress bar is shown during this process.
+A progress bar is shown while `swga count` is running.
 
 ```sh
 $ swga count
@@ -82,7 +82,7 @@ $ swga filter
 ```
 
 The program will filter the primers based on melting temp and frequency of binding to foreground and background genome. Primers are then sorted by *frequency of foreground binding / frequency of background binding* and the top N primers are chosen.
-The program will output the the parameters used and progress.
+The the parameters used and progress bar are shown while `swga filter` is running.
 
 ```sh
 $ swga filter
@@ -109,4 +109,40 @@ Finding binding sites for 200 primers:
 
 Updating database... [================================] 2/2 - 00:00:00
 Marked 200 primers as active.
+```
+
+## Step 4: Filter individual primers
+```sh
+$ swga find_sets
+```
+
+The program will identify primer sets that pass the defined thresholds and parameters.
+The parameters used and progress bar are shown while `swga find_sets` is running.
+The progress bar can be interpreted as follows
+`Sets: number of sets searched | Passed: number of sets passing filters | Smallest max binding distance: smallest max_fg_bind_dist found in any set that has been searched`
+
+```sh
+$ swga find_sets
+Command: find_sets
+- fg_genome_fp: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
+- max_fg_bind_dist: 36000
+- bg_genome_len: 4641652
+- max_dimer_bp: 3
+- workers: 4
+- reset: False
+- min_size: 2
+- max_sets: 50000
+- min_bg_bind_dist: 30000
+- max_size: 15
+- primer_db: primers.db
+Command: score
+- fg_genome_fp: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
+- bg_genome_len: 4641652
+- score_expression: (fg_dist_mean * fg_dist_gini) / (bg_ratio)
+- bg_genome_fp: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta
+- input: None
+- primer_db: primers.db
+Composing primer compatibility graph...
+Now finding sets. If nothing appears, try relaxing your parameters.
+Sets: 1,172 | Passed: 1,126 | Smallest max binding distance:   8,424
 ```
