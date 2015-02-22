@@ -40,7 +40,7 @@ Below is a table of all parameters, a short definition, and their category. Comp
 
 Parameters utilized by the `count` command impact the identification of selective primers.
 
-### HIGH IMPACT PARAMETERS
+#### HIGH IMPACT PARAMETERS
 
 **min_size; max_size**: This is the size (number of bases) in the primers to be searched. The defaults `min_size = 5; max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
 
@@ -56,7 +56,7 @@ Excluding primers can be important for decreasing amplification of problematic D
 
 **exclude_threshold**: maximum number of instances of a given primer allowed in the *exclude* FASTA file. Primers that are found more frequently than this threshold will be excluded from further analysis.
 
-### ORGANIZATIONAL PARAMETERS
+#### ORGANIZATIONAL PARAMETERS
 
 **primer_db**: name of the primer database.  By default this will be primers.db and should only need to be changed if you are attempting to store multiple primer databases in the same folder.
 
@@ -68,19 +68,19 @@ Excluding primers can be important for decreasing amplification of problematic D
 
 Parameters utilized by the `filter` command impact the identification of selective primers
 
-### HIGH IMPACT PARAMETERS
+#### HIGH IMPACT PARAMETERS
 
 **min_tm**: the minimum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very low calculated melting temperatures will rarely or never bind at 30C (the temperature at which the phi29 reaction runs) and thus are not useful to prime the enzyme.  
 
 **max_tm**: the maximum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very high calculated melting temperatures will bind inaccurately at 30C (the temperature at which the phi29 reaction runs) and thus may prime background locations.
 
-### LOW IMPACT PARAMETERS
+#### LOW IMPACT PARAMETERS
 
 ## find_sets
 
 Parameters utilized by the `find_sets` command  impact the identification of selective sets from the selective primers.
 
-### HIGH IMPACT PARAMETERS
+#### HIGH IMPACT PARAMETERS
 
 **min_size**: minimum number of primers in a set. While increasing this value will remove smaller primer sets from the final output, it will not have a significant effect on search time as the algorithm still searches smaller sets to identify larger candidate sets.
 Steph has some comments about this
@@ -93,7 +93,7 @@ Steph has some comments about this
 
 **max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites.
 
-### LOW IMPACT PARAMETERS
+#### LOW IMPACT PARAMETERS
 
 ## score
 
@@ -102,17 +102,4 @@ Parameters utilized by the `score` command impact how the *selectivity* of sets 
 ## export
 
 Parameters utilized by the `export` command impact how sets are processed for visualization.
-
-### Selective primers 
-
-
-
-
-
-
-### Primer Sets
-Parameters associated with assembling primer sets are utilized by the `find_sets` command.
-
-
-
 
