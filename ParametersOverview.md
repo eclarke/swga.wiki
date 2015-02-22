@@ -16,8 +16,8 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count |[min_fg_bind](#count)|Minimum binding sites for a primer in the foreground genome|High Impact|
 |count |[max_bg_bind](#count)|Maximum binding sites for a primer in the background genome|High Impact|
 |count, find_sets|[max_dimer_bp](#count)|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
-|count|[exclude_fp](#count)|Path to fasta of primer sequences to exclude||
-|count|[exclude_threshold](#count)|# of binding sites threshold to use for excluding exclude_fp primers||
+|count|[exclude_fp](#count)|Path to fasta of primer sequences to exclude|High Impact|
+|count|[exclude_threshold](#count)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
 |summary, filter|bg_length|Length of background genome (autofilled by program)|Organizational|
 |summary, filter|fg_length|Length of foreground genome (autofilled by program)|Organizational|
 |filter|skip_filtering|Skip the filtering step||
