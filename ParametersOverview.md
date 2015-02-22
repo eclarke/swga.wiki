@@ -76,6 +76,8 @@ Parameters utilized by the `filter` command impact the identification of selecti
 
 #### LOW IMPACT PARAMETERS
 
+#### ORGANIZATIONAL PARAMETERS
+
 ## find_sets
 
 Parameters utilized by the `find_sets` command  impact the identification of selective sets from the selective primers.
@@ -94,6 +96,8 @@ Steph has some comments about this
 **max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites.
 
 #### LOW IMPACT PARAMETERS
+
+#### ORGANIZATIONAL PARAMETERS
 
 ## score
 
