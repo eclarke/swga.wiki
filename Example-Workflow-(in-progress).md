@@ -190,3 +190,4 @@ $ swga export bedgraph
 ```
 
 The Integrative Genomics Viewer can be found here (http://www.broadinstitute.org/igv/)
+
