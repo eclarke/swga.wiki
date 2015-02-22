@@ -38,7 +38,7 @@ Below is a table of all parameters, a short definition, and their category. Comp
 
 ## count
 
-Parameters utilized by the `count` command are associated with finding selective primers.
+Parameters utilized by the `count` command impact the identification of selective primers.
 
 ### HIGH IMPACT PARAMETERS
 
@@ -66,7 +66,7 @@ Excluding primers can be important for decreasing amplification of problematic D
 
 ## filter
 
-Parameters utilized by the `filter` command are associated with finding selective primers
+Parameters utilized by the `filter` command impact the identification of selective primers
 
 ### HIGH IMPACT PARAMETERS
 
@@ -74,27 +74,13 @@ Parameters utilized by the `filter` command are associated with finding selectiv
 
 **max_tm**: the maximum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very high calculated melting temperatures will bind inaccurately at 30C (the temperature at which the phi29 reaction runs) and thus may prime background locations.
 
+### LOW IMPACT PARAMETERS
+
 ## find_sets
 
-Parameters utilized by the `find_sets` command are associated with choosing selective sets from the selective primers.
+Parameters utilized by the `find_sets` command  impact the identification of selective sets from the selective primers.
 
-
-
-## score
-
-## export
-
-## summary
-
-### Selective primers 
-
-
-
-
-
-
-### Primer Sets
-Parameters associated with assembling primer sets are utilized by the `find_sets` command.
+### HIGH IMPACT PARAMETERS
 
 **min_size**: minimum number of primers in a set. While increasing this value will remove smaller primer sets from the final output, it will not have a significant effect on search time as the algorithm still searches smaller sets to identify larger candidate sets.
 Steph has some comments about this
@@ -107,7 +93,26 @@ Steph has some comments about this
 
 **max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites.
 
+### LOW IMPACT PARAMETERS
+
+## score
+
+Parameters utilized by the `score` command impact how the *selectivity* of sets is scored.
+
+## export
+
+Parameters utilized by the `export` command impact how sets are processed for visualization.
+
+### Selective primers 
 
 
 
-## LOW IMPACT PARAMETERS
+
+
+
+### Primer Sets
+Parameters associated with assembling primer sets are utilized by the `find_sets` command.
+
+
+
+
