@@ -8,18 +8,18 @@ Below is a table of all parameters, a short definition, and their category. Comp
 
 |Command | Parameter     | Definition| Category |
 |--------|---------------|-----------|----------|
-|count, summary, filter, find_sets, export   |[primer_db](#count)|Primer database name|Organizational|
-|count, filter, find_sets, export   |[fg_genome_fp](#count)|Path to foreground genome|Organizational|
-|count, filter   |[bg_genome_fp](#count)|Path to background genome|Organizational|
-|count   |[min_size](#count) |Minimum primer size|High Impact|
-|count |[max_size](#count)|Maximum primer size|High Impact|
-|count |[min_fg_bind](#count)|Minimum binding sites for a primer in the foreground genome|High Impact|
-|count |[max_bg_bind](#count)|Maximum binding sites for a primer in the background genome|High Impact|
-|count, find_sets|[max_dimer_bp](#count)|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
-|count|[exclude_fp](#count)|Path to fasta of primer sequences to exclude|High Impact|
-|count|[exclude_threshold](#count)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
-|summary, filter|bg_length|Length of background genome (autofilled by program)|Organizational|
-|summary, filter|fg_length|Length of foreground genome (autofilled by program)|Organizational|
+|count, summary, filter, find_sets, export   |[primer_db](#organizational-parameters)|Primer database name|Organizational|
+|count, filter, find_sets, export   |[fg_genome_fp](#organizational-parameters)|Path to foreground genome|Organizational|
+|count, filter   |[bg_genome_fp](#high-impact-parameters)|Path to background genome|Organizational|
+|count   |[min_size](#high-impact-parameters) |Minimum primer size|High Impact|
+|count |[max_size](#high-impact-parameters)|Maximum primer size|High Impact|
+|count |[min_fg_bind](#high-impact-parameters)|Minimum binding sites for a primer in the foreground genome|High Impact|
+|count |[max_bg_bind](#high-impact-parameters)|Maximum binding sites for a primer in the background genome|High Impact|
+|count, find_sets|[max_dimer_bp](#high-impact-parameters)|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
+|count|[exclude_fp](#high-impact-parameters)|Path to fasta of primer sequences to exclude|High Impact|
+|count|[exclude_threshold](#high-impact-parameters)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
+|summary, filter|[bg_length](#organizational-parameters-1)|Length of background genome (autofilled by program)|Organizational|
+|summary, filter|[fg_length](#organizational-parameters-1)|Length of foreground genome (autofilled by program)|Organizational|
 |filter|skip_filtering|Skip the filtering step||
 |filter|max_primers|Maximum number of primers to keep after filtering||
 |filter|fg_min_avg_rate |**should not be user accessible?**||
@@ -102,4 +102,3 @@ Parameters utilized by the `score` command impact how the *selectivity* of sets 
 ## export
 
 Parameters utilized by the `export` command impact how sets are processed for visualization.
-
