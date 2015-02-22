@@ -104,7 +104,8 @@ Steph has some comments about this
 
 **min_bg_bind_dist**: minimum allowable AVERAGE distance between primers in the background dataset. Larger distances between priming sites result in lower levels of amplification by the phi29 enzyme. However, this enzyme has high processivity (~70kb), so the primers may need to be quite far apart. Note that this is an AVERAGE distance, thus some areas of the background may be amplified despite a large values for this parameter.
 
-**max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites. Therefore, the goal of this parameter is to ensure that the foreground genome has no large gaps in primer coverage. Importantly, primer coverage will vary across the genome and this parameter should be much larger than the desired average distance between foreground primer binding sites.
+**max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites. Therefore, the goal of this parameter is to ensure that the foreground genome has no large gaps in primer coverage.
+*Importantly*, primer coverage will vary across the genome and this parameter should be much larger than the desired average distance between foreground primer binding sites.
 
 **max_sets**:
 
