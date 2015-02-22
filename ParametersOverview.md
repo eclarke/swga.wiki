@@ -14,7 +14,8 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count   |[min_size](#selective-primers) |Minimum primer size|High Impact|
 |count |[max_size](#selective-primers)|Maximum primer size|High Impact|
 |count |[min_fg_bind](#selective-primers)|Minimum binding sites for a primer in the foreground genome|High Impact|
-|count |[min_bg_bind](#selective-primers)|Maximum binding sites for a primer in the background genome]|High Impact|
+|count |[max_bg_bind](#selective-primers)|Maximum binding sites for a primer in the background genome|High Impact|
+|count, find_sets|max_dimer_bp|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
 |count|exclude_fp|Path to fasta of primer sequences to exclude||
 |count|exclude_threshold|# of binding sites threshold to use for excluding exclude_fp primers||
 |summary, filter|bg_length|Length of background genome (autofilled by program)|Organizational|
@@ -27,7 +28,6 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |filter|[max_tm](#selective-primers)|Maximum primer melting temperature||
 |find_sets|[min_size](#primer-sets)|Minimum set size||
 |find_sets|[max_size](#primer-sets)|Maximum set size||
-| find_sets |[max_hetdimer_bind](#primer-sets)|Maximum consecutive base binding allowed for homo- or hetero-dimer formation||
 | find_sets |[min_bg_bind_dist](#primer-sets)|Minimum average distance between primers in a set in the background genome||
 | find_sets |[max_fg_bind_dist](#primer-sets)|Maximum distance between any two primer binding sites in a set in the foreground genome||
 | find_sets |[max_sets](#primer-sets)|Maximum number of primer sets to produce||
