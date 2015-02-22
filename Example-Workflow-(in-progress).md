@@ -183,3 +183,5 @@ score	set_size	bg_ratio	fg_max_dist	fg_dist_mean	fg_dist_std	fg_dist_gini	scorin
 0.007912158675353683	2	125450.054054	16815	1897.3395833333334	2041.5075141599243	0.5231434278955658	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAATTTTTA,TCTAGAA
 ```
 The output can also be sent to a tab separated file by specifying `--output output_file_name`
+
+###Export primer binding bedgraph
