@@ -25,12 +25,12 @@ $ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 ```
 The output from this command should give you an overview of your two genomes as shown below
 
+**At this point, the FASTA parser used by SWGA cannot handle blank lines in a FASTA file like those present at the end of the files downloaded from NCBI, this will be fixed in a future release.  Until then, please ensure there are no blank lines in the FASTA files**
+
 ```sh
 $ swga init --fg_genome_fp borrelia.fasta --bg_genome_fp ecoli.fasta
 
 ## SWGA Initialization ---------------------------
-
-**At this point, the FASTA parser used by SWGA cannot handle blank lines in a FASTA file like those present at the end of the files downloaded from NCBI, this will be fixed in a future release.  Until then, please ensure there are no blank lines in the FASTA files**
 
 This will set up a workspace for SWGA in the current directory (/Users/def/swga_workspace/swga-master/Bb_v_Ec).
 
