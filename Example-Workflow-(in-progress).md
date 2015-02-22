@@ -157,33 +157,25 @@ $ swga export sets
 The program will export the sets identified by `swga find_sets`.  By default, all sets are exported, in the order that they were identified, to the terminal window.
 
 A more relevant output can be obtained by setting `--limit` and `--order_by`.
-`swga export sets --limit 10 --order_by score` will export the top 10 sets by score *(for the default scoring function smaller scores are better)*
+`swga export sets --limit 2 --order_by score` will export the top 2 sets by score *(for the default scoring function smaller scores are better)*
 
 ```sh
-$ swga export sets --limit 10 --order_by score
+$ swga export sets --limit 2 --order_by score
 Command: export
-- fg_genome_fp: /Users/def/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
+- fg_genome_fp: /Users/sesh/swga_workspace/swga-master/Bb_v_Ec/borrelia.fasta
 - what: sets
 - window_size: 10000.0
 - order_by: score
 - opts_str: None
-- limit: 10
+- limit: 2
 - no_header: False
 - ids: None
 - step_size: None
-- descending: True
-- output: <open file '<stdout>', mode 'w' at 0x102562150>
+- descending: False
+- output: <open file '<stdout>', mode 'w' at 0x10245b150>
 - output_folder: None
 - primer_db: primers.db
 score	set_size	bg_ratio	fg_max_dist	fg_dist_mean	fg_dist_std	fg_dist_gini	scoring_fn	primers
-0.06201441646769777	3	37432.677419	28999	4120.918552036199	5065.415616320476	0.563312673533874	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AATAAAATAA,ATACTAAT,TAGAATCA
-0.059497721573214604	2	56605.512195	31120	5875.6322580645165	6806.094807796823	0.5731977183331635	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAATCAAAAA,ACAATAGA
-0.05938850803889913	3	37133.216	28917	3613.9801587301586	4662.12048300032	0.6102098517610699	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAATAAAATA,AATAAAATAA,TAGAATCA
-0.05898558729163285	3	37133.216	31917	4120.918552036199	4848.792720655476	0.5315136725293418	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAGCTTGA,CTTTTGAAA,TAGAATCA
-0.05892723961601627	3	36548.440945	33441	3810.5564853556484	5003.522543617153	0.5651927075309645	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	ATACTAAT,TAGAATCA,TCAAGAGA
-0.05793492561204582	3	42196.836364	23093	4120.918552036199	4974.705449724425	0.5932343832915763	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAAATAAAAA,AAATCAAAAA,ACAATAGA
-0.057898101325671567	3	38046.327869	34740	4275.694835680752	4615.444631560594	0.5151934903414044	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AATAAAATAA,AATAATAGA,TCAAGAGA
-0.057742765008561986	3	36262.90625	29868	3129.632302405498	4834.501132362577	0.6690627753656028	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAAACAAAA,AAATCAAAAA,ACAATAGA
-0.05726493184606401	3	41076.566372	31917	4295.86320754717	5011.19847412532	0.547560911537027	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	CTTTTGAAA,TAGAATCA,TCAAAAGAA
-0.05723583405534926	3	41076.566372	34740	4420.985436893204	4957.15426968391	0.5317935491964674	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AATAAAATAA,AATAATAGA,ATTAATAAAA
+0.007548279685464906	2	193402.166667	16830	2837.143302180685	2899.00613972277	0.5145505497220889	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAATTTTTTA,AATTTAGAA
+0.007912158675353683	2	125450.054054	16815	1897.3395833333334	2041.5075141599243	0.5231434278955658	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAATTTTTA,TCTAGAA
 ```
