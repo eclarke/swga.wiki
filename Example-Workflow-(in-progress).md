@@ -185,3 +185,6 @@ score	set_size	bg_ratio	fg_max_dist	fg_dist_mean	fg_dist_std	fg_dist_gini	scorin
 The output can also be sent to a tab separated file by specifying `--output output_file_name`
 
 ###Export primer binding bedgraph
+```sh
+$ swga export bedgraph
+```
