@@ -76,6 +76,10 @@ Parameters utilized by the `filter` command are associated with finding selectiv
 
 ## find_sets
 
+Parameters utilized by the `find_sets` command are associated with choosing selective sets from the selective primers.
+
+
+
 ## score
 
 ## export
