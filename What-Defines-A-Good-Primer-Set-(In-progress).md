@@ -1,2 +1,2 @@
 The goal of this page will be to lay out the current best guesses as to what makes a good primer set.  It will also deal with how specific parameters can be tuned to get to a good primer set.
-This will overlap to a degree with the parameters page, but providing it in this format may allow us to reach a broader audience who does not want to read through the whole parameters page.
+This will overlap to a degree with the parameters page (and we will link to the parameters page), but providing it in this format may allow us to reach a broader audience who does not want to read through the whole parameters page.
