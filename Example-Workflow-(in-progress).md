@@ -189,4 +189,4 @@ The output can also be sent to a tab separated file by specifying `--output outp
 $ swga export bedgraph
 ```
 
-Information on the Integrative Genomics viewer can be found [here](http://www.broadinstitute.org/igv/)
+The Integrative Genomics Viewer can be found here (http://www.broadinstitute.org/igv/)
