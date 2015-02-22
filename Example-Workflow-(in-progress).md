@@ -55,3 +55,22 @@ Background genome: /Users/def/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta
 
 Done!
 ```
+
+## Step 4: Count the frequency of primers (kmers) in the foreground and background genomes
+
+```sh
+$ swga count
+```
+
+The program will count the frequency of primers from the `min_size` to `max_size` as defined in the parameters.cfg file.
+A progress bar is shown during this process.
+
+```sh
+$ swga count
+In .swga_tmp:
+> /Users/def/swga_workspace/lib/python2.7/site-packages/swga/bin/dsk /Users/def/swga_workspace/swga-master/Bb_v_Ec/ecoli.fasta 8 -o ecoli.fasta-8mers -t 1
+Available disk space in /Users/def/swga_workspace/swga-master/Bb_v_Ec/.swga_tmp: 20872052 MB
+Sequentially counting ~35 MB of kmers with 4 partition(s) and 9 passes using 1 thread(s), ~4096 MB of memory and ~4 MB of disk space
+| Counting kmers                                                                                     |
+99.1   %     elapsed:      1 min 10    sec      estimated remaining:      0 min 1     sec 
+```
