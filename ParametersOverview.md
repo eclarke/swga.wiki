@@ -36,22 +36,57 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |export|window_size|Size of sliding window used to calculate the number of primer binding sites in the bedgraph||
 
 
-## HIGH IMPACT PARAMETERS
-### Selective primers 
-Parameters associated with finding selective primers are utilized by the `count` command and the `filter` command.
+## count
 
-  **min_size; max_size**: This is the number of bases in the primers to be searched. The defaults `min_size = 5; max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
+Parameters utilized by the `count` command are associated with finding selective primers.
 
-  **max_bg_bind**: maximum number of sites in the background (bg) dataset that a primer binds. If a k-mer binds in MORE locations in the background than is specified by this parameter, that sequence is excluded as a potential primer.
+### HIGH IMPACT PARAMETERS
+
+**min_size; max_size**: This is the number of bases in the primers to be searched. The defaults `min_size = 5; max_size = 12` were chosen for computational efficiency. Generally, very small primers (<5bp) are not specific and very large primers (>12bp) will have annealing temperatures that are too high and will bind everywhere during the run.
 
 **min_fg_bind**: minimum number of sites in the target (foreground - fg) dataset that a primer binds. If a k-mer binds in FEWER locations in the target than is specified by this parameter, that sequence is excluded as a potential primer.
+
+**max_bg_bind**: maximum number of sites in the background (bg) dataset that a primer binds. If a k-mer binds in MORE locations in the background than is specified by this parameter, that sequence is excluded as a potential primer.
+
+**max_dimer_bp**: maximum number of consecutive complimentary bases between two primers in a primer set. 
+Sesh, can you comment why this is important
+
+**exclude_fp**
+
+**exclude_threshold**
+
+### ORGANIZATIONAL PARAMETERS
+
+**primer_db**
+
+**fg_genome_fp**
+
+**bg_genome_fp**
+
+## filter
+
+Parameters utilized by the `filter` command are associated with finding selective primers
+
+### HIGH IMPACT PARAMETERS
 
 **min_tm**: the minimum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very low calculated melting temperatures will rarely or never bind at 30C (the temperature at which the phi29 reaction runs) and thus are not useful to prime the enzyme.  
 
 **max_tm**: the maximum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very high calculated melting temperatures will bind inaccurately at 30C (the temperature at which the phi29 reaction runs) and thus may prime background locations.
 
-**max_dimer_bp**: maximum number of consecutive complimentary bases between two primers in a primer set. 
-Sesh, can you comment why this is important
+## find_sets
+
+## score
+
+## export
+
+## summary
+
+### Selective primers 
+
+
+
+
+
 
 ### Primer Sets
 Parameters associated with assembling primer sets are utilized by the `find_sets` command.
