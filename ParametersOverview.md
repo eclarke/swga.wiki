@@ -51,10 +51,10 @@ Parameters utilized by the `count` command are associated with finding selective
 **max_dimer_bp**: maximum number of consecutive complimentary bases between two primers in a primer set. 
 Sesh, can you comment why this is important
 
-**exclude_fp**: path to an `exclude` FASTA file of sequences to exclude from the primer search. This file is treated as a third "genome": the program finds all possible primers between the minimum and maximum size and excludes these primers. The stringency of exclusion can be tuned using the `exclude_threshold` parameter.
+**exclude_fp**: path to an *exclude* FASTA file of sequences to exclude from the primer search. This file is treated as a third "genome": the program finds all possible primers between the minimum and maximum size and excludes these primers. The stringency of exclusion can be tuned using the `exclude_threshold` parameter.
 Excluding primers can be important for decreasing amplification of problematic DNA. Examples include short circular DNA molecules (i.e. mitochondrial genomes) which are preferentially amplified by phi29 or telomeric repeats.
 
-**exclude_threshold**: maximum number of instances of a given primer allowed in the `exclude` FASTA file. Primers that are found more frequently than this threshold will be excluded from further analysis.
+**exclude_threshold**: maximum number of instances of a given primer allowed in the *exclude* FASTA file. Primers that are found more frequently than this threshold will be excluded from further analysis.
 
 ### ORGANIZATIONAL PARAMETERS
 
