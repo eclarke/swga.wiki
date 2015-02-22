@@ -111,7 +111,7 @@ Updating database... [================================] 2/2 - 00:00:00
 Marked 200 primers as active.
 ```
 
-## Step 4: Filter individual primers
+## Step 4: Find selective primer sets
 ```sh
 $ swga find_sets
 ```
@@ -145,4 +145,9 @@ Command: score
 Composing primer compatibility graph...
 Now finding sets. If nothing appears, try relaxing your parameters.
 Sets: 1,172 | Passed: 1,126 | Smallest max binding distance:   8,424
+```
+
+## Step 4: Export top sets or analyses of top sets
+```sh
+$ swga export sets
 ```
