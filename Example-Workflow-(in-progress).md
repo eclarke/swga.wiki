@@ -179,3 +179,5 @@ score	set_size	bg_ratio	fg_max_dist	fg_dist_mean	fg_dist_std	fg_dist_gini	scorin
 0.007548279685464906	2	193402.166667	16830	2837.143302180685	2899.00613972277	0.5145505497220889	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAATTTTTTA,AATTTAGAA
 0.007912158675353683	2	125450.054054	16815	1897.3395833333334	2041.5075141599243	0.5231434278955658	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAATTTTTA,TCTAGAA
 ```
+
+The output can also be sent to a tab separated file by specifying `--output output_file_name`
