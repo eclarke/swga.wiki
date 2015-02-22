@@ -157,7 +157,10 @@ $ swga export sets
 The program will export the sets identified by `swga find_sets`.  By default, all sets are exported, in the order that they were identified, to the terminal window.
 
 A more relevant output can be obtained by setting `--limit` and `--order_by`.
+
 `swga export sets --limit 2 --order_by score` will export the top 2 sets by score *(for the default scoring function smaller scores are better)*
+
+The actual set data is exported in tab separated format with a header line. The primers of a set, separated by commas, are shown in the last column.
 
 ```sh
 $ swga export sets --limit 2 --order_by score
@@ -179,5 +182,4 @@ score	set_size	bg_ratio	fg_max_dist	fg_dist_mean	fg_dist_std	fg_dist_gini	scorin
 0.007548279685464906	2	193402.166667	16830	2837.143302180685	2899.00613972277	0.5145505497220889	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAATTTTTTA,AATTTAGAA
 0.007912158675353683	2	125450.054054	16815	1897.3395833333334	2041.5075141599243	0.5231434278955658	(fg_dist_mean * fg_dist_gini) / (bg_ratio)	AAAATTTTTA,TCTAGAA
 ```
-
 The output can also be sent to a tab separated file by specifying `--output output_file_name`
