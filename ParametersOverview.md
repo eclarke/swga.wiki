@@ -20,20 +20,21 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count|[exclude_threshold](#high-impact-parameters)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
 |summary, filter|[bg_length](#organizational-parameters-1)|Length of background genome (autofilled by program)|Organizational|
 |summary, filter|[fg_length](#organizational-parameters-1)|Length of foreground genome (autofilled by program)|Organizational|
-|filter|skip_filtering|Skip the filtering step||
-|filter|max_primers|Maximum number of primers to keep after filtering||
+|filter|[skip_filtering](#high-impact-parameters-1)|Skip the filtering step||
+|filter|[max_primers](#high-impact-parameters-1)|Maximum number of primers to keep after filtering||
 |filter|fg_min_avg_rate |**should not be user accessible?**||
 |filter| bg_max_avg_rate |**should not be user accessible?**||
-|filter|[min_tm](#selective-primers)|Minimum primer melting temperature||
-|filter|[max_tm](#selective-primers)|Maximum primer melting temperature||
-|find_sets|[min_size](#primer-sets)|Minimum set size||
-|find_sets|[max_size](#primer-sets)|Maximum set size||
-| find_sets |[min_bg_bind_dist](#primer-sets)|Minimum average distance between primers in a set in the background genome||
-| find_sets |[max_fg_bind_dist](#primer-sets)|Maximum distance between any two primer binding sites in a set in the foreground genome||
-| find_sets |[max_sets](#primer-sets)|Maximum number of primer sets to produce||
-| find_sets |[score_expression](#primer-sets)|Expression used to calculate the score for a primer set||
-| find_sets |plugin_score_fun|||
-|export|window_size|Size of sliding window used to calculate the number of primer binding sites in the bedgraph||
+|filter|[min_tm](#high-impact-parameters-1)|Minimum primer melting temperature||
+|filter|[max_tm](#high-impact-parameters-1)|Maximum primer melting temperature||
+|find_sets|[min_size](#high-impact-parameters-2)|Minimum set size||
+|find_sets|[max_size](#high-impact-parameters-2)|Maximum set size||
+| find_sets |[min_bg_bind_dist](#high-impact-parameters-2)|Minimum average distance between primers in a set in the background genome||
+| find_sets |[max_fg_bind_dist](#high-impact-parameters-2)|Maximum distance between any two primer binding sites in a set in the foreground genome||
+| find_sets |[max_sets](#high-impact-parameters-2)|Maximum number of primer sets to produce||
+| find_sets |[workers](#high-impact-parameters-2)|Maximum number of primer sets to produce||
+| score |[score_expression](#high-impact-parameters-3)|Expression used to calculate the score for a primer set||
+| score |[plugin_score_fun](#organizational-parameters-3)|||
+|export|[window_size](#high-impact-parameters-4)|Size of sliding window used to calculate the number of primer binding sites in the bedgraph||
 
 
 ## count
@@ -56,6 +57,8 @@ Excluding primers can be important for decreasing amplification of problematic D
 
 **exclude_threshold**: maximum number of instances of a given primer allowed in the *exclude* FASTA file. Primers that are found more frequently than this threshold will be excluded from further analysis.
 
+#### LOW IMPACT PARAMETERS
+
 #### ORGANIZATIONAL PARAMETERS
 
 **primer_db**: name of the primer database.  By default this will be primers.db and should only need to be changed if you are attempting to store multiple primer databases in the same folder.
@@ -70,6 +73,10 @@ Parameters utilized by the `filter` command impact the identification of selecti
 
 #### HIGH IMPACT PARAMETERS
 
+**skip_filtering**:
+
+**max_primers**:
+
 **min_tm**: the minimum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very low calculated melting temperatures will rarely or never bind at 30C (the temperature at which the phi29 reaction runs) and thus are not useful to prime the enzyme.  
 
 **max_tm**: the maximum allowable melting temperature of a primer. k-mer sequences with calculated melting temperatures below this parameter value will be excluded as a potential primer. k-mers with very high calculated melting temperatures will bind inaccurately at 30C (the temperature at which the phi29 reaction runs) and thus may prime background locations.
@@ -77,6 +84,10 @@ Parameters utilized by the `filter` command impact the identification of selecti
 #### LOW IMPACT PARAMETERS
 
 #### ORGANIZATIONAL PARAMETERS
+
+**bg_length**:
+
+**fg_length**:
 
 ## find_sets
 
@@ -94,6 +105,10 @@ Steph has some comments about this
 **min_bg_bind_dist**: minimum allowable AVERAGE distance between primers in the background dataset. Larger distances between priming sites result in lower levels of amplification by the phi29 enzyme. However, this enzyme has high processivity (~70kb), so the primers may need to be quite far apart. Note that this is an AVERAGE distance, thus some areas of the background may be amplified despite a large values for this parameter.
 
 **max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites.
+
+**max_sets**:
+
+**workers**:
 
 #### LOW IMPACT PARAMETERS
 
