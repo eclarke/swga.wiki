@@ -25,9 +25,7 @@ This method will install SWGA into a Python virtual environment (virtualenv) on 
     ```
     We're now working in a virtual environment, so all the Python packages we need will be installed here and not system-wide (and so we don't need admin privileges). To exit this virtualenv, type `deactivate`. To return to it (e.g. in a new terminal session), simply run `cd ~/swga_workspace; source bin/activate`
 
-2. Download SWGA.
-
-If you have closed the terminal window or exited the virtual environment, return to it first: `cd ~/swga_workspace; source bin/activate`
+2. Download SWGA.  If you have closed the terminal window or exited the virtual environment, return to it first: `cd ~/swga_workspace; source bin/activate`
     ```sh
     $ curl -LOk https://github.com/eclarke/swga/archive/master.tar.gz
     $ tar xvfz master.tar.gz
