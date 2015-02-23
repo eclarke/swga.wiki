@@ -95,16 +95,17 @@ Parameters utilized by the `find_sets` command  impact the identification of sel
 
 #### HIGH IMPACT PARAMETERS
 
-**min_size**: minimum number of primers in a set. While increasing this value will remove smaller primer sets from the final output, it will not have a significant effect on search time as the algorithm still searches smaller sets to identify larger candidate sets.
+**min_size**: minimum number of primers in a set. While increasing this value will remove smaller primer sets from the final output, it will not have a significant effect on search time as the algorithm still searches smaller sets to identify larger candidate sets.  
 Steph has some comments about this
 
-**max_size**: maximum number of primers in a set. Theoretically, selective sets may be of any size. However, it is unclear if increasing the maximum set size after a point yields better sets. The size of the best set may also depend on the specific foreground and background genomes that are used.
-It is important to note that changing the maximum set size will change the size of the search space and may change the order in which the algorithm searches the space.
+**max_size**: maximum number of primers in a set. Theoretically, selective sets may be of any size. However, it is unclear if increasing the maximum set size after a point yields better sets. The size of the best set may also depend on the specific foreground and background genomes that are used.  
+It is important to note that changing the maximum set size will change the size of the search space and may change the order in which the algorithm searches the space.  
 Steph has some comments about this
 
-**min_bg_bind_dist**: minimum allowable AVERAGE distance between primers in the background dataset. Larger distances between priming sites result in lower levels of amplification by the phi29 enzyme. However, this enzyme has high processivity (~70kb), so the primers may need to be quite far apart. Note that this is an AVERAGE distance, thus some areas of the background may be amplified despite a large values for this parameter.
+**min_bg_bind_dist**: minimum allowable AVERAGE distance between primers in the background dataset. Larger distances between priming sites result in lower levels of amplification by the phi29 enzyme. However, this enzyme has high processivity (~70kb), so the primers may need to be quite far apart.  
+Note that this is an AVERAGE distance, thus some areas of the background may be amplified despite a large values for this parameter.
 
-**max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites. Therefore, the goal of this parameter is to ensure that the foreground genome has no large gaps in primer coverage.
+**max_fg_bind_dist**: The maximum allowable distance between any two primer binding sites in the target (foreground=fg) genome. The expectation is that amplification is negatively correlated with distance between primer binding sites. Therefore, the goal of this parameter is to ensure that the foreground genome has no large gaps in primer coverage.  
 *Importantly*, primer coverage will vary across the genome and this parameter should be *much larger* than the desired average distance between foreground primer binding sites.
 
 **max_sets**:
