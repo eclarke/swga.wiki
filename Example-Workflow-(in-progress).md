@@ -76,7 +76,7 @@ Sequentially counting ~35 MB of kmers with 4 partition(s) and 9 passes using 1 t
 99.1   %     elapsed:      1 min 10    sec      estimated remaining:      0 min 1     sec 
 ```
 
-## Step 4: Filter individual primers
+## Step 5: Filter individual primers
 ```sh
 $ swga filter
 ```
@@ -111,7 +111,7 @@ Updating database... [================================] 2/2 - 00:00:00
 Marked 200 primers as active.
 ```
 
-## Step 4: Find selective primer sets
+## Step 6: Find selective primer sets
 ```sh
 $ swga find_sets
 ```
@@ -147,7 +147,7 @@ Now finding sets. If nothing appears, try relaxing your parameters.
 Sets: 1,172 | Passed: 1,126 | Smallest max binding distance:   8,424
 ```
 
-## Step 4: Export top sets or analyses of top sets
+## Step 7: Export top sets or analyses of top sets
 A number of different files can be produced by the swga export command
 
 ###Export sets
