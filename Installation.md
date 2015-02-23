@@ -42,4 +42,4 @@ This method will install SWGA into a Python virtual environment (virtualenv) on 
     $ py.test 
     ```
 
-If everything worked, go on over to [[Quick Start|home_quickstart_guide]] to get started!
+If everything worked, go on over to [Quick Start](home_quickstart_guide) to get started!
