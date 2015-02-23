@@ -62,7 +62,7 @@ $ swga filter
 ```
 
 The program will filter the primers based on melting temp and frequency of binding to foreground and background genome. Primers are then sorted by *frequency of foreground binding / frequency of background binding* and the top N primers are chosen.
-The the parameters used and progress bar are shown while `swga filter` is running.
+The the parameters used and progress are shown while `swga filter` is running.
 
 ```sh
 ...
