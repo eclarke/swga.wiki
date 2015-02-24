@@ -1,5 +1,5 @@
 ## A note on updating
-Updates and bug fixes are released all the time. To update
+Updates and bug fixes are released all the time. To update  
 1. Enter the virtual environment `cd ~/swga_workspace; source bin/activate`.
 1. Uninstall swga `pip uninstall swga`
 1. Follow steps 3-5 in the [[Installation]] instructions.
