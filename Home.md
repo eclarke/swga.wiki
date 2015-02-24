@@ -1,0 +1,8 @@
+## Table of Contents
+1. [[Introduction]] - A short description of SWGA
+2. [[Installation]] - Installation instructions
+3. [[Quick Start]] - A generic usage walkthrough
+4. [[Example Workflow]] - Finding primer sets for amplification of _Borrelia burgdorfi_ against _E. coli_
+5. [[Parameters Overview]] - An in-depth description of all the options available.
+
+For more resources, see the Pages menu to the right.
