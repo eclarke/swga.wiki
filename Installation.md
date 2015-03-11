@@ -3,7 +3,7 @@
 - Linux or Mac OS X
 - Python 2.7+ (have not tested on Python 3+)
 - GCC 4.6 or higher, with C++ support (G++)
-
+- zlib1g-dev package
 
 # Recommended installation (self-contained, no admin required)
 This method will install SWGA into a Python virtual environment (virtualenv) on your machine. This is the best choice if you are using a computer in which you do not have administrative rights (e.g. a server or cluster). You will still need **GCC 4.6** or higher installed. 
