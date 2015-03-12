@@ -16,7 +16,7 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |count |[min_fg_bind](#high-impact-parameters)|Minimum binding sites for a primer in the foreground genome|High Impact|
 |count |[max_bg_bind](#high-impact-parameters)|Maximum binding sites for a primer in the background genome|High Impact|
 |count, find_sets|[max_dimer_bp](#high-impact-parameters)|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
-|count|[exclude_fp](#high-impact-parameters)|Path to fasta of primer sequences to exclude|High Impact|
+|count|[exclude_fp](#high-impact-parameters)|Path to a fasta file of primer sequences to exclude|High Impact|
 |count|[exclude_threshold](#high-impact-parameters)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
 |summary, filter|[bg_length](#organizational-parameters-1)|Length of background genome (autofilled by program)|Organizational|
 |summary, filter|[fg_length](#organizational-parameters-1)|Length of foreground genome (autofilled by program)|Organizational|
@@ -52,7 +52,7 @@ Parameters utilized by the `count` command impact the identification of selectiv
 **max_dimer_bp**: maximum number of consecutive complimentary bases between two primers in a primer set. 
 Sesh, can you comment why this is important
 
-**exclude_fp**: path to an *exclude* FASTA file of sequences to exclude from the primer search. This file is treated as a third "genome": the program finds all possible primers between the minimum and maximum size and excludes these primers. The stringency of exclusion can be tuned using the `exclude_threshold` parameter.  
+**exclude_fp**: path to an *exclude* FASTA file of one or more sequences to exclude from the primer search. This file is treated as a third "genome": the program finds all possible primers between the minimum and maximum size and excludes these primers. The stringency of exclusion can be tuned using the `exclude_threshold` parameter.
 Excluding primers can be important for decreasing amplification of problematic DNA. Examples include short circular DNA molecules (i.e. mitochondrial genomes) which are preferentially amplified by phi29 or telomeric repeats.
 
 **exclude_threshold**: maximum number of instances of a given primer allowed in the *exclude* FASTA file. Primers that are found more frequently than this threshold will be excluded from further analysis.
