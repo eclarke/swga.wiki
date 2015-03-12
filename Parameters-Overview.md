@@ -9,14 +9,14 @@ Below is a table of all parameters, a short definition, and their category. Comp
 |Command | Parameter     | Definition| Category |
 |--------|---------------|-----------|----------|
 |count, summary, filter, find_sets, export   |[primer_db](#organizational-parameters)|Primer database name|Organizational|
-|count, filter, find_sets, export   |[fg_genome_fp](#organizational-parameters)|Path to foreground genome|Organizational|
-|count, filter   |[bg_genome_fp](#high-impact-parameters)|Path to background genome|Organizational|
+|count, filter, find_sets, export   |[fg_genome_fp](#organizational-parameters)|Path to foreground genome (Specified during `swga init`|Organizational|
+|count, filter   |[bg_genome_fp](#high-impact-parameters)|Path to background genome. (Specified during `swga init`)|Organizational|
 |count   |[min_size](#high-impact-parameters) |Minimum primer size|High Impact|
 |count |[max_size](#high-impact-parameters)|Maximum primer size|High Impact|
 |count |[min_fg_bind](#high-impact-parameters)|Minimum binding sites for a primer in the foreground genome|High Impact|
 |count |[max_bg_bind](#high-impact-parameters)|Maximum binding sites for a primer in the background genome|High Impact|
 |count, find_sets|[max_dimer_bp](#high-impact-parameters)|Maximum consecutive complementary bases allowed between a primer and itself or another primer|High Impact|
-|count|[exclude_fp](#high-impact-parameters)|Path to a fasta file of primer sequences to exclude|High Impact|
+|count|[exclude_fp](#high-impact-parameters)|Path to a fasta file of primer sequences to exclude. (Can be specified during `swga init` step)|High Impact|
 |count|[exclude_threshold](#high-impact-parameters)|# of binding sites threshold to use for excluding exclude_fp primers|High Impact|
 |summary, filter|[bg_length](#organizational-parameters-1)|Length of background genome (autofilled by program)|Organizational|
 |summary, filter|[fg_length](#organizational-parameters-1)|Length of foreground genome (autofilled by program)|Organizational|
