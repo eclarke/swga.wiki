@@ -46,7 +46,8 @@ If everything worked, go on over to [[Quick Start]] to get started!
 
 
 ## A note on updating
-To properly update swga you must uninstall the current version
+Updating swga using these steps does not automatically remove the old version.
+You must first manually uninstall the current version.
 
 1. Enter the virtual environment `cd ~/swga_workspace; source bin/activate`.
 1. Uninstall swga `pip uninstall swga`
