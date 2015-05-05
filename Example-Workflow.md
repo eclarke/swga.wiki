@@ -122,7 +122,7 @@ $ swga export bedgraph
 
 As with `swga export sets`, more relevant sets can be exported by setting limit and order by
 
-`swga export bedgraph --limit 2 --order_by score` will export a bedgraph for the two sets output using
+`swga export bedgraph --limit 2 --order_by score` will export a bedgraph for the two sets that are output by the command
 `swga export sets --limit 2 --order_by score`
 
 
