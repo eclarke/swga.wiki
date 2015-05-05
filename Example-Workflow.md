@@ -120,5 +120,10 @@ The output can also be sent to a tab separated file by specifying `--output outp
 $ swga export bedgraph
 ```
 
-The Integrative Genomics Viewer can be found here (http://www.broadinstitute.org/igv/)
+As with `swga export sets`, more relevant sets can be exported by setting limit and order by
 
+`swga export bedgraph --limit 2 --order_by score` will export a bedgraph for the two sets output using
+`swga export sets --limit 2 --order_by score`
+
+
+The Integrative Genomics Viewer can be found here (http://www.broadinstitute.org/igv/)
