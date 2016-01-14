@@ -25,17 +25,10 @@ This method will install SWGA into a Python virtual environment (virtualenv) on 
     ```
     We're now working in a virtual environment, so all the Python packages we need will be installed here and not system-wide (and so we don't need admin privileges). To exit this virtualenv, type `deactivate`. To return to it (e.g. in a new terminal session), simply run `cd ~/swga_workspace; source bin/activate`
 
-2. Download SWGA.
+2. Install SWGA into your virtual environment.
     ```sh
-    $ curl -LOk https://github.com/eclarke/swga/archive/master.tar.gz
-    $ tar xvfz master.tar.gz
-    $ cd swga-master
+    $ pip install git+https://github.com/eclarke/swga
     ```
-
-3. Build and install SWGA
-
-    This part should be easy: just type `make`. 
-    The compiler should detect if you're using a Mac or Linux computer automatically. If you encounter problems, make sure you have a relatively up-to-date version of GCC installed, or have installed the Xcode tools on Mac OS X.
 
 4. (optional) Run the tests
     ```sh
