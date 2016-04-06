@@ -29,13 +29,15 @@ This method will install SWGA into a Python virtual environment (virtualenv) on 
     ```sh
     $ pip install git+https://github.com/eclarke/swga
     ```
+   You can ignore messages about missing `libyaml` if they show up.
 
-4. (optional) Run the tests
-    ```sh
-    $ py.test 
-    ```
+3. Verify everything's working:
+   ```sh
+   $ swga
+   ```
+   If you see a list of options, you're ready to get started!
 
-If everything worked, go on over to [[Quick Start]] to get started!
+Next steps: [[Quick Start]]
 
 
 ## A note on updating
