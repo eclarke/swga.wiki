@@ -6,3 +6,5 @@
 5. [[Parameters Overview]] - An in-depth description of all the options available.
 
 For more resources, see the Pages menu to the right.
+
+For current SWGA wet lab protocols and best practices go to the [selectiveWGA blog](http://selectivewga.blogspot.com/)
