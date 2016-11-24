@@ -7,4 +7,4 @@
 
 For more resources, see the Pages menu to the right.
 
-For current SWGA wet lab protocols and best practices go to the [selectiveWGA blog](http://selectivewga.blogspot.com/)
+For current SWGA wet lab protocols and best practices go to the [SWGA blog](http://selectivewga.blogspot.com/)
